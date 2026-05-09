@@ -1,6 +1,6 @@
 # Cloudflare Workers Fullstack React Template
 
-[cloudflarebutton]
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/greteliis04-max/Website-Survey)
 
 A production-ready fullstack application template built with Cloudflare Workers, featuring a React frontend with shadcn/ui components, Tailwind CSS, and Durable Objects for scalable entity-based storage (users, chats, messages). Includes API routes powered by Hono, TanStack Query for data fetching, and seamless deployment to Cloudflare's global edge network.
 
@@ -80,7 +80,7 @@ This builds the app and deploys via Wrangler. Configure your Cloudflare account 
 
 For custom domains/bindings, edit `wrangler.jsonc` and run `wrangler deploy`.
 
-[cloudflarebutton]
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/greteliis04-max/Website-Survey)
 
 ## API Examples
 
